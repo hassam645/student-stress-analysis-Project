@@ -1,2 +1,2 @@
 # student-stress-analysis-Project
-kaggle kernels pull hassambinshahid/data-preprocessing
+https://www.kaggle.com/code/hassambinshahid/data-preprocessing
